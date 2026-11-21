@@ -104,3 +104,16 @@ section h2 {
 footer {
     padding: 0px;
 }
+
+header {
+    display: grid;
+    grid-template-columns: 100px 1fr 1fr;
+    align-items: center;
+
+}
+
+ul {
+    display: flex;
+    list-style: none;
+
+}
