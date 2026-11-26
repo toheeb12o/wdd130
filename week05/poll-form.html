@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header></header>
+    <main>
+        <form>
+            <fieldset>
+                <legend> Contact Information</legend>
+                <label for="fullname"> Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+                <label for="useremail"> Email: </label>
+                <input type="email" id="useremail" name="useremail" required>
+
+            </fieldset>
+            <fieldset>
+                <legend> Questions </legend>
+                <label for="quantity"> What is your favourite internet browser?</label>
+                <select name="quantity" id="quantity">
+                    <option value="chrome">chrome</option>
+                    <option value="operamini">opera mini</option>
+                    <option value="firefox">Fire fox</option>
+                </select>
+                <label for="pet">Do yo have a house gold pet?
+                    <input type="checkbox" name="pet">
+                </label>
+                <label for="places">List the places you have lived:
+                    <textarea id="places" name="places" rows="4" placeholder="stillwater florida, amsterdam Netherland, Timbuktu Mali"></textarea>
+                </label>
+
+            </fieldset>
+            <button type="submit">Submit poll</button>
+        </form>
+    </main>
+    <footer></footer>
+
+</body>
+
+</html>
