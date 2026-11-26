@@ -41,6 +41,7 @@ article {
 
 .hero {
     position: relative;
+    display: flex;
 }
 
 .hero article {
@@ -49,8 +50,7 @@ article {
 }
 
 .hero article img {
-    float: right;
-
+    align-items: center;
 }
 
 .hero image {
@@ -67,7 +67,6 @@ main div {
 
 h1 {
     position: absolute;
-    top: 20px;
     width: 100%;
     padding: 16px;
     text-align: center;
