@@ -44,9 +44,11 @@ article {
     display: flex;
 }
 
-.hero article {
-    position: absolute;
-    float: right;
+.hero p {
+    text-align: center;
+    padding-top: 40px;
+    padding-left: 40%;
+
 }
 
 .hero article img {
@@ -90,22 +92,16 @@ h1 {
     background-color: var(--secondary-color);
     position: absolute;
     top: 80%;
-    padding-bottom: 30px;
-    padding-top: 10px;
+    padding-top: 10px 120px 30px 0;
     opacity: 80%;
     text-align: left;
-    padding-right: 120px;
 }
 
-section h2 {
-    background-color: var(--secondary-color);
-    text-align: center;
-    color: var(--accent2-color);
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
+.hero iframe {
+    position: relative;
+    right: 60%;
+    padding: 150px 0 0 0;
 
-footer {
-    padding: 0px;
 }
 
 header {
@@ -114,6 +110,7 @@ header {
     align-items: center;
     padding-bottom: 10px;
     padding-left: 100px;
+    background-color: var(--secondary-color);
 
 }
 
@@ -128,6 +125,8 @@ ul {
 footer {
     display: flex;
     justify-content: center;
+    background-color: var(--secondary-color);
+    padding: 0px;
 }
 
 footer nav {
@@ -135,10 +134,100 @@ footer nav {
     flex-direction: row;
     justify-content: flex-end;
     gap: 30px;
+
 }
 
 figure {
     display: flex;
     justify-content: space-evenly;
-    padding-top: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+}
+
+main section {
+    background-color: var(--secondary-color);
+}
+
+main section h2 {
+    color: var(--accent1-color);
+    text-align: center;
+}
+
+.hero form {
+    position: absolute;
+    padding: 145px 0 0 370px;
+    width: 100%;
+    max-width: 650px;
+    border-radius: 7px;
+    display: grid;
+
+}
+
+.hero form label {
+    text-align: left;
+    padding-right: 16px;
+    font-size: 15px;
+    width: 100%;
+}
+
+button {
+    max-width: 390px;
+    width: 100%;
+    background-color: var(--secondary-color);
+    border-radius: 5px;
+    border: 5px black;
+    cursor: pointer;
+    font-weight: 300;
+    margin: 10px;
+    margin-left: 0;
+
+}
+
+input,
+select,
+textarea {
+    padding: 2px;
+    font-size: 15px;
+    margin: 5px;
+}
+
+label[for="email"],
+label[for="fullname"] {
+    display: flex;
+    text-align: center;
+    gap: 30px;
+}
+
+input[type="checkbox"] {
+    width: 15px;
+    height: 10px;
+    top: 10px;
+}
+
+label[for="Message"] {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    margin-top: 10px;
+
+}
+
+textarea {
+    width: px;
+    padding-left: 110px;
+}
+
+input[type="email"],
+input[type="text"] {
+    padding-left: 35px;
+
+}
+
+label[for="radio"] {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: row;
+    gap: 5px;
+    width: 100px;
 }
