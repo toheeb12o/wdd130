@@ -17,7 +17,7 @@ header img {
     width: 840px;
     max-width: 100%;
     height: 100%;
-    max-height: 700px;
+    max-height: 900px;
     position: absolute;
 }
 
@@ -89,7 +89,7 @@ section {
     background-color: rgba(0, 255, 174, 0.196);
     position: relative;
     text-align: center;
-    margin-top: 26px;
+    margin-top: 60px;
     font-size: 25px;
 
 }
