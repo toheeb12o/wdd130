@@ -82,7 +82,7 @@ h3 {
     text-align: center;
     position: relative;
     font-size: 25px;
-    margin-top: 205px;
+    margin-top: 190px;
 
 }
 
@@ -100,7 +100,12 @@ h3 {
     position: relative;
     color: rgb(8, 8, 1);
     margin-bottom: 25px;
-    background-color: rgba(0, 255, 174, 0.317);
+    font-style: italic;
+    padding-left: 20px;
+    padding-right: 20px;
+    border: 1px solid;
+    border-radius: 10px;
+    background-color: rgba(10, 120, 23, 0.692);
 
 }
 
@@ -108,6 +113,8 @@ h3 {
     background-color: ;
     bottom: 3px;
     text-align: center;
+    font-weight: 100;
+    font-style: italic;
 
 }
 
@@ -117,7 +124,7 @@ h3 {
     flex-direction: row;
     position: relative;
     align-items: center;
-    background-color: rgba(0, 0, 0, 0.692);
+    background-color: rgba(10, 120, 23, 0.692);
 }
 
 label {
@@ -132,8 +139,18 @@ label {
 label[for="email"],
 label[for="fullname"] {
     display: grid;
-    text-align: center;
     gap: 5px;
+}
+
+input[type="email"],
+input[type="text"] {}
+
+input[placeholder="NAME"],
+input[placeholder="EMAIL"] {
+    font-size: 15px;
+    text-align: center;
+    color: #000000;
+
 }
 
 button {
