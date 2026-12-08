@@ -39,6 +39,7 @@ header {
     align-items: center;
     padding-bottom: 10px;
     padding-left: 100px;
+    color: var(--primary-color);
     background-color: var(--secondary-color);
 
 }
@@ -47,7 +48,7 @@ ul {
     display: flex;
     list-style: none;
     justify-content: space-evenly;
-    text-decoration: none;
+    color: var(--primary-color);
 
 }
 
