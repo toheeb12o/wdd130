@@ -32,7 +32,7 @@ nav {
 }
 
 nav a {
-    color: #050505;
+    color: #fdfdfd;
     font-size: 20px;
     padding: 5px;
     display: block;
@@ -62,19 +62,25 @@ p {
 aside {
     display: flex;
     gap: 10px;
-    top: 50%;
+    bottom: 90px;
     align-items: center;
     justify-content: space-evenly;
     border: 1px light #e0ff19;
     border-width: 100%;
-    background-color: rgba(0, 255, 174, 0.084);
 
 }
 
 aside img {
-    border: 2px solid rgb(10, 120, 23);
-    border-radius: 10px;
-    border-style: double;
+    border: 15px solid #f3f3f1ba;
+    border-radius: 3x;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.9)
+}
+
+aside h1 {
+    color: #ffff;
+    font-weight: 500;
+    gap: 100px;
+    background-color: #687b1f;
 }
 
 h3 {
@@ -107,8 +113,8 @@ h3 {
     padding-right: 20px;
     border: 1px solid;
     border-radius: 10px;
-    background-color: rgba(10, 120, 23, 0.692);
-
+    background-color: #687b1f;
+    top: 1px;
 }
 
 .newsletter p {
@@ -203,6 +209,11 @@ button footer {
 
 }
 
+.third img:nth-last-of-type(1) {
+    top: 190px;
+    left: 280px;
+}
+
 .third img:nth-last-of-type(2) {
     top: 400px;
     left: 40px;
@@ -237,7 +248,7 @@ button footer {
 }
 
 .third button {
-    background-color: #687b1f;
+    background-color: #98b71d;
     color: #ffffff;
     border: none;
     border-radius: 8px;
@@ -245,6 +256,7 @@ button footer {
     position: relative;
     cursor: pointer;
     z-index: 3;
+    text-decoration: none;
     font-style: italic;
     width: 300px;
     height: 70px;

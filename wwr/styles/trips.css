@@ -1,6 +1,6 @@
 :root {
-    --primary-color: rgba(2, 40, 234, 0.505);
-    --secondary-color: rgba(0, 255, 174, 0.863);
+    --primary-color: #ffff;
+    --secondary-color: rgb(10, 120, 23);
     --accent1-color: rgb(14, 12, 12);
     --accent2-color: rgb(20, 16, 1);
     --heading-font: "times new roman", "Georgia";
@@ -101,8 +101,8 @@ form {
 
 button {
     margin: 16px;
-    background-color: var(--secondary-color);
-    color: #000;
+    background-color: #687b1f;
+    color: #ffff;
     border: none;
     border-radius: 8px;
     padding: 10px;
